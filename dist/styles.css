@@ -531,7 +531,7 @@ a { color: inherit; }
   border-bottom: 1px solid rgba(255,255,255,.08);
 }
 
-.member-card > div { padding: 1rem 1.05rem 1.15rem; }
+.member-card > div { padding: 1rem 1.05rem 1.15rem; text-align: center; }
 .member-card h3 { margin: 0; color: var(--text); font-size: 1.06rem; line-height: 1.55; }
 .member-card p { margin: .25rem 0 0; color: var(--mint); font-size: .92rem; }
 
