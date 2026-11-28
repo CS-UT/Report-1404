@@ -255,7 +255,7 @@ a { color: inherit; }
   content: "";
   position: absolute;
   z-index: 0;
-  inset: 4rem 0 8rem;
+  inset: 0 0 8rem;
   pointer-events: none;
   background-image: url("assets/images/activity-timeline.svg?v=timeline-3");
   background-position: center top;
@@ -277,7 +277,7 @@ a { color: inherit; }
 }
 .timeline-traveler {
   --timeline-angle: 0deg;
-  top: 4rem;
+  top: 0;
   left: 50%;
   width: 42px;
   height: 42px;
