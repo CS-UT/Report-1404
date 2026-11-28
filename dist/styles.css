@@ -344,14 +344,14 @@ a { color: inherit; }
 .activity--gallery { grid-template-columns: minmax(0, 1.52fr) minmax(300px, .68fr); }
 .activity--gallery .activity__body { max-width: 450px; }
 .activity--poster-gallery {
-  grid-template-columns: 390px minmax(0, 1fr);
+  grid-template-columns: 420px minmax(0, 1fr);
   grid-template-areas:
     "poster body"
     "gallery gallery";
   row-gap: 3.5rem;
 }
 .activity--poster-gallery.activity--reverse {
-  grid-template-columns: minmax(0, 1fr) 390px;
+  grid-template-columns: minmax(0, 1fr) 420px;
   grid-template-areas:
     "body poster"
     "gallery gallery";
@@ -387,7 +387,7 @@ a { color: inherit; }
 .activity__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .activity__media--wide { aspect-ratio: 3 / 2; min-height: 0; }
 .activity__media--poster {
-  width: min(100%, 390px);
+  width: min(100%, 420px);
   aspect-ratio: 3 / 4;
   min-height: 0;
   justify-self: center;
