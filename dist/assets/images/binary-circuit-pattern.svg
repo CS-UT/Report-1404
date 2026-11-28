@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280">
+  <g fill="#6dbb95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2.4">
+    <text x="-18" y="24" opacity=".76">0110100111010010110101100011010110010111010010110101100011010110</text>
+    <text x="-62" y="68" opacity=".44">1100010110101100100101110100101101011000110101100101110100101101</text>
+    <text x="-6" y="112" opacity=".7">0011010110010111010010110101100011010110010111010010110101100011</text>
+    <text x="-88" y="156" opacity=".38">1011010010010111010010110101100011010110010111010010110101100011</text>
+    <text x="-34" y="200" opacity=".64">0100101101011000110101100101110100101101011000110101100101110100</text>
+    <text x="-76" y="244" opacity=".42">1110100101101011000110101100101110100101101011000110101100101110</text>
+  </g>
+  <g fill="none" stroke="#6dbb95" stroke-width="1" opacity=".42">
+    <path d="M-12 42h86l14 14h78l18-18h118l16 16h86l18-18h70"/>
+    <path d="M-20 130h54l16-16h98l20 20h70l18-18h112l16 16h108"/>
+    <path d="M-8 218h114l18-18h76l18 18h90l18-18h76l18 18h72"/>
+    <path d="M94 0v26l14 14v46l-14 14v42l18 18v42l-18 18v60"/>
+    <path d="M354 0v34l-14 14v46l16 16v48l-14 14v46l14 14v48"/>
+  </g>
+  <g fill="#ef8a45" opacity=".72">
+    <circle cx="88" cy="56" r="2.4"/><circle cx="184" cy="38" r="2.4"/><circle cx="318" cy="54" r="2.4"/><circle cx="422" cy="36" r="2.4"/>
+    <circle cx="50" cy="114" r="2.4"/><circle cx="168" cy="134" r="2.4"/><circle cx="256" cy="116" r="2.4"/><circle cx="384" cy="132" r="2.4"/>
+    <circle cx="124" cy="200" r="2.4"/><circle cx="218" cy="218" r="2.4"/><circle cx="326" cy="200" r="2.4"/><circle cx="420" cy="218" r="2.4"/>
+  </g>
+</svg>
