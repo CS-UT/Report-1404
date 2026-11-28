@@ -255,7 +255,7 @@ a { color: inherit; }
   content: "";
   position: absolute;
   z-index: 0;
-  inset: 0 0 8rem;
+  inset: 4rem 0 8rem;
   pointer-events: none;
   background-image: url("assets/images/activity-timeline.svg?v=timeline-3");
   background-position: center top;
@@ -267,6 +267,7 @@ a { color: inherit; }
 .timeline-run > * { position: relative; z-index: 1; }
 .activities {
   position: relative;
+  padding-top: 4rem;
   padding-bottom: 5rem;
 }
 .activities > * { position: relative; z-index: 1; }
@@ -276,7 +277,7 @@ a { color: inherit; }
 }
 .timeline-traveler {
   --timeline-angle: 0deg;
-  top: 0;
+  top: 4rem;
   left: 50%;
   width: 42px;
   height: 42px;
@@ -324,7 +325,7 @@ a { color: inherit; }
   0%, 100% { transform: scale(.94); opacity: .78; }
   50% { transform: scale(1.08); opacity: 1; }
 }
-.section-heading { padding-block: 2rem 4rem; }
+.section-heading { padding-block: 0 4rem; }
 .chapter { padding-bottom: 7rem; }
 .chapter__heading { display: flex; align-items: baseline; justify-content: space-between; gap: 2rem; margin-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,.1); padding-bottom: 1rem; }
 .chapter__heading span { color: var(--accent); font-family: Estedad, Vazirmatn, sans-serif; font-size: 1.75rem; font-weight: 800; }

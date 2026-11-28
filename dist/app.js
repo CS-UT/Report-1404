@@ -88,7 +88,8 @@ if (activitiesSection && timelineTraveler && !prefersReducedMotion) {
 
   const measureTimeline = () => {
     const sectionRect = activitiesSection.getBoundingClientRect();
-    const trackStart = 0;
+    const rootFontSize = Number.parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+    const trackStart = rootFontSize * 4;
     const trackWidth = Math.min(1200, activitiesSection.clientWidth);
     const segmentHeight = trackWidth * 1600 / 1200;
     const sectionTop = window.scrollY + sectionRect.top;
